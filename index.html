@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>XIAZE | Luxury Fashion</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.7);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+.logo{
+font-size:34px;
+font-weight:900;
+letter-spacing:8px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#999;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.9)),
+url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:120px;
+letter-spacing:20px;
+background:linear-gradient(90deg,#fff,#777,#fff);
+-webkit-background-clip:text;
+color:transparent;
+animation:glow 3s infinite;
+}
+
+@keyframes glow{
+50%{
+filter:drop-shadow(0 0 30px white);
+}
+}
+
+.hero p{
+font-size:25px;
+color:#ccc;
+margin:25px;
+}
+
+.btn{
+padding:15px 40px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+font-weight:bold;
+margin:10px;
+}
+
+.btn2{
+background:transparent;
+border:1px solid white;
+color:white;
+}
+
+/* TITLE */
+
+.title{
+text-align:center;
+font-size:50px;
+margin:80px 0 30px;
+}
+
+/* PRODUCTS */
+
+.products{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+padding:40px;
+}
+
+.card{
+width:320px;
+background:#111;
+border-radius:25px;
+overflow:hidden;
+border:1px solid #333;
+position:relative;
+transition:.5s;
+}
+
+.card:hover{
+transform:translateY(-15px);
+box-shadow:0 0 40px rgba(255,255,255,.4);
+}
+
+.badge{
+position:absolute;
+top:15px;
+left:15px;
+background:white;
+color:black;
+padding:6px 15px;
+border-radius:20px;
+font-size:12px;
+font-weight:bold;
+z-index:5;
+}
+
+.card img{
+width:100%;
+height:380px;
+object-fit:cover;
+transition:.6s;
+}
+
+.card:hover img{
+transform:scale(1.08);
+}
+
+.info{
+padding:25px;
+}
+
+.info h2{
+font-size:28px;
+}
+
+.desc{
+color:#aaa;
+margin:10px 0;
+}
+
+.price{
+font-size:22px;
+margin:15px 0;
+}
+
+.buy{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.whatsapp{
+display:inline-block;
+margin-top:10px;
+padding:12px 25px;
+background:#25D366;
+color:white;
+text-decoration:none;
+border-radius:30px;
+}
+
+/* ABOUT */
+
+.about{
+padding:100px 15%;
+text-align:center;
+}
+
+.about h2{
+font-size:60px;
+letter-spacing:10px;
+}
+
+.about p{
+margin-top:20px;
+color:#aaa;
+line-height:1.8;
+font-size:20px;
+}
+
+/* NEWSLETTER */
+
+.newsletter{
+text-align:center;
+padding:80px 20px;
+}
+
+.newsletter input{
+padding:15px;
+width:300px;
+border:none;
+border-radius:30px;
+outline:none;
+}
+
+.newsletter button{
+padding:15px 30px;
+border:none;
+border-radius:30px;
+margin-left:10px;
+cursor:pointer;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+padding:80px 20px;
+}
+
+.contact p{
+color:#aaa;
+margin-top:15px;
+}
+
+/* CART */
+
+.cart{
+position:fixed;
+right:20px;
+bottom:20px;
+background:white;
+color:black;
+padding:15px 25px;
+border-radius:20px;
+font-weight:bold;
+z-index:1000;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px;
+color:#777;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+.hero h1{
+font-size:55px;
+letter-spacing:10px;
+}
+
+nav{
+display:none;
+}
+
+.card{
+width:90%;
+}
+
+.newsletter input{
+width:90%;
+margin-bottom:10px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">XIAZE</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#shop">Shop</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>XIAZE</h1>
+
+<p>Luxury Fashion For The New Generation</p>
+
+<button class="btn" onclick="explore()">Explore Collection</button>
+
+<button class="btn btn2">Shop Now</button>
+
+</div>
+
+</section>
+
+<h1 class="title" id="shop">NEW COLLECTION</h1>
+
+<section class="products">
+
+<div class="card">
+
+<span class="badge">NEW</span>
+
+<img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=800&q=80">
+
+<div class="info">
+
+<h2>Oversized Hoodie</h2>
+
+<p class="desc">Premium cotton luxury hoodie.</p>
+
+<p class="price">₹1999</p>
+
+<button class="buy" onclick="addCart(1999)">Add To Cart</button>
+
+<br>
+
+<a class="whatsapp" target="_blank"
+href="https://wa.me/916354218511?text=I want to buy Oversized Hoodie">
+Buy Now
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<span class="badge">SALE</span>
+
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80">
+
+<div class="info">
+
+<h2>Premium T-Shirt</h2>
+
+<p class="desc">Luxury everyday streetwear.</p>
+
+<p class="price">₹999</p>
+
+<button class="buy" onclick="addCart(999)">Add To Cart</button>
+
+<br>
+
+<a class="whatsapp" target="_blank"
+href="https://wa.me/916354218511?text=I want to buy Premium T-Shirt">
+Buy Now
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<span class="badge">BEST</span>
+
+<img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80">
+
+<div class="info">
+
+<h2>Luxury Jacket</h2>
+
+<p class="desc">Exclusive winter collection.</p>
+
+<p class="price">₹3499</p>
+
+<button class="buy" onclick="addCart(3499)">Add To Cart</button>
+
+<br>
+
+<a class="whatsapp" target="_blank"
+href="https://wa.me/916354218511?text=I want to buy Luxury Jacket">
+Buy Now
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<h2>XIAZE</h2>
+
+<p>
+Fashion is confidence, identity and future style.
+XIAZE creates premium streetwear for modern generations.
+</p>
+
+</section>
+
+<section class="newsletter">
+
+<h2>Join Our Newsletter</h2>
+
+<br>
+
+<input type="email" placeholder="Enter Email">
+
+<button>Subscribe</button>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>Email: support@xiaze.com</p>
+
+<p>WhatsApp: +91 63542 18511</p>
+
+<p>Address: C-201 brahmlok recedency near cancer hospital</p>
+
+</section>
+
+<div class="cart">
+
+🛒 <span id="count">0</span>
+
+<br>
+
+₹ <span id="total">0</span>
+
+</div>
+
+<footer>
+
+© 2026 XIAZE Luxury Fashion
+
+</footer>
+
+<script>
+
+let cart=0;
+let total=0;
+
+function addCart(price){
+
+cart++;
+total += price;
+
+document.getElementById("count").innerHTML=cart;
+document.getElementById("total").innerHTML=total;
+
+alert("Added To Cart 🛒");
+
+}
+
+function explore(){
+
+document.getElementById("shop")
+.scrollIntoView({
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+</body>
+</html>
